@@ -1,19 +1,19 @@
-# Monitoring report, 2026-12-19T12:20:25+00:00
+# Monitoring report, 2026-12-19T21:25:29+00:00
 
 * Sites checked: 14 (failed: none)
 * Retrain recommended: USGS-03290500
 * Input drift alerts (two or more inputs far outside their normal year-to-year range): none
-* Matured forecasts scored so far (forward holdout): 359
+* Matured forecasts scored so far (forward holdout): 424
 
 ## Forward holdout
 
 | Forecaster | Horizon | n | MAE (mg/L) | 80% coverage |
 |---|---|---|---|---|
-| gbm | 1 h | 82 | 0.061 | 0.88 |
-| gbm | 3 h | 82 | 0.098 | 0.87 |
-| gbm | 6 h | 82 | 0.137 | 0.83 |
-| gbm | 12 h | 68 | 0.182 | 0.88 |
-| gbm | 24 h | 45 | 0.236 | 0.91 |
+| gbm | 1 h | 95 | 0.059 | 0.88 |
+| gbm | 3 h | 95 | 0.097 | 0.86 |
+| gbm | 6 h | 95 | 0.138 | 0.85 |
+| gbm | 12 h | 81 | 0.184 | 0.86 |
+| gbm | 24 h | 58 | 0.231 | 0.88 |
 
 ## Sites
 
