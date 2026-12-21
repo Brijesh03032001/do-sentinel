@@ -1,25 +1,25 @@
-# Monitoring report, 2026-12-20T21:41:24+00:00
+# Monitoring report, 2026-12-21T05:48:09+00:00
 
 * Sites checked: 14 (failed: none)
 * Retrain recommended: USGS-03290500
 * Input drift alerts (two or more inputs far outside their normal year-to-year range): USGS-03293500
-* Matured forecasts scored so far (forward holdout): 627
+* Matured forecasts scored so far (forward holdout): 692
 
 ## Forward holdout
 
 | Forecaster | Horizon | n | MAE (mg/L) | 80% coverage |
 |---|---|---|---|---|
-| gbm | 1 h | 134 | 0.053 | 0.90 |
-| gbm | 3 h | 134 | 0.092 | 0.87 |
-| gbm | 6 h | 134 | 0.129 | 0.87 |
-| gbm | 12 h | 120 | 0.180 | 0.87 |
-| gbm | 24 h | 105 | 0.220 | 0.89 |
+| gbm | 1 h | 147 | 0.054 | 0.88 |
+| gbm | 3 h | 147 | 0.091 | 0.88 |
+| gbm | 6 h | 147 | 0.127 | 0.88 |
+| gbm | 12 h | 133 | 0.183 | 0.86 |
+| gbm | 24 h | 118 | 0.217 | 0.89 |
 
 ## Sites
 
 | Site | Model | Weather | Action | Input drift | Output drift | Retrain |
 |---|---|---|---|---|---|---|
-| USGS-01184000 | gbm | disabled | none | elevated | unknown | no |
+| USGS-01184000 | gbm | disabled | maintenance | elevated | unknown | no |
 | USGS-01654500 | gbm | disabled | none | elevated | unknown | no |
 | USGS-02110400 | gbm | disabled | none | major (1 major) | unknown | no |
 | USGS-02110704 | gbm | disabled | none | elevated | unknown | no |
