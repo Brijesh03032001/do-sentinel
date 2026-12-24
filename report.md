@@ -1,19 +1,19 @@
-# Monitoring report, 2026-12-24T06:14:46+00:00
+# Monitoring report, 2026-12-24T14:02:52+00:00
 
-* Sites checked: 13 (failed: USGS-08211200)
+* Sites checked: 14 (failed: none)
 * Retrain recommended: none
 * Input drift alerts (two or more inputs far outside their normal year-to-year range): none
-* Matured forecasts scored so far (forward holdout): 1244
+* Matured forecasts scored so far (forward holdout): 1311
 
 ## Forward holdout
 
 | Forecaster | Horizon | n | MAE (mg/L) | 80% coverage |
 |---|---|---|---|---|
-| gbm | 1 h | 258 | 0.074 | 0.84 |
-| gbm | 3 h | 258 | 0.106 | 0.88 |
-| gbm | 6 h | 257 | 0.181 | 0.86 |
-| gbm | 12 h | 243 | 0.236 | 0.85 |
-| gbm | 24 h | 228 | 0.304 | 0.87 |
+| gbm | 1 h | 271 | 0.074 | 0.84 |
+| gbm | 3 h | 271 | 0.110 | 0.87 |
+| gbm | 6 h | 270 | 0.189 | 0.85 |
+| gbm | 12 h | 257 | 0.256 | 0.83 |
+| gbm | 24 h | 242 | 0.322 | 0.86 |
 
 ## Sites
 
@@ -31,5 +31,5 @@
 | USGS-07143672 | gbm | disabled | none | elevated | unknown | no |
 | USGS-08065350 | gbm | disabled | none | major (1 major) | unknown | no |
 | USGS-08068000 | gbm | disabled | none | stable | unknown | no |
-| USGS-08211200 | - | - | - | - | - | error: UpstreamError: USGS API still failing after 2 attempts (HTTP 429, Retry-After 954s): https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items |
+| USGS-08211200 | gbm | disabled | none | major (1 major) | unknown | no |
 | USGS-10133650 | gbm | disabled | none | elevated | unknown | no |
