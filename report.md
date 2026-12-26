@@ -1,19 +1,19 @@
-# Monitoring report, 2026-12-25T23:00:30+00:00
+# Monitoring report, 2026-12-26T06:00:47+00:00
 
 * Sites checked: 14 (failed: none)
 * Retrain recommended: none
 * Input drift alerts (two or more inputs far outside their normal year-to-year range): none
-* Matured forecasts scored so far (forward holdout): 1569
+* Matured forecasts scored so far (forward holdout): 1631
 
 ## Forward holdout
 
 | Forecaster | Horizon | n | MAE (mg/L) | 80% coverage |
 |---|---|---|---|---|
-| gbm | 1 h | 323 | 0.074 | 0.85 |
-| gbm | 3 h | 323 | 0.123 | 0.86 |
-| gbm | 6 h | 322 | 0.210 | 0.83 |
-| gbm | 12 h | 308 | 0.284 | 0.81 |
-| gbm | 24 h | 293 | 0.391 | 0.81 |
+| gbm | 1 h | 336 | 0.075 | 0.85 |
+| gbm | 3 h | 336 | 0.124 | 0.85 |
+| gbm | 6 h | 335 | 0.210 | 0.83 |
+| gbm | 12 h | 321 | 0.283 | 0.80 |
+| gbm | 24 h | 303 | 0.390 | 0.81 |
 
 ## Sites
 
